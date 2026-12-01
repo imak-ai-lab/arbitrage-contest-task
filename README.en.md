@@ -25,15 +25,16 @@ Codabench. [Competition files](https://www.codabench.org/competitions/18505/) ·
 
 ## Competition phases
 
-All dates are in 2026 and use Moscow time (MSK, UTC+3).
+All dates and times use Moscow time (MSK, UTC+3).
 
 | Phase | Starts | Ends |
 |---|---|---|
-| Development | November 20, 00:00 | December 14, 23:59 |
-| Final | December 15, 00:00 | December 15, 23:59 |
+| Development | November 20, 2026, 00:00 | January 15, 2027, 23:59 |
+| Final | January 16, 2027, 00:00 | January 16, 2027, 23:59 |
 
 During Development, participants build and submit strategies and compare
-preliminary results on the leaderboard.
+preliminary results on the leaderboard. Each participant can submit up to 15
+times per day and 400 times during the phase.
 
 In the Final, the organizers evaluate submissions frozen by the end of
 Development on the same private data. Interim results are hidden. The
