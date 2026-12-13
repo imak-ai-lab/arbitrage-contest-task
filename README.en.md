@@ -32,6 +32,8 @@ All dates and times use Moscow time (MSK, UTC+3).
 | Development | November 20, 2026, 00:00 | January 15, 2027, 23:59 |
 | Final | January 16, 2027, 00:00 | January 16, 2027, 23:59 |
 
+Development submissions are evaluated on multiple independent episodes from a private validation dataset.
+
 During Development, participants build and submit strategies and compare
 preliminary results on the leaderboard. Each participant can submit up to 15
 times per day and 400 times during the phase.
